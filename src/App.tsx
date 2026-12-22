@@ -39,12 +39,7 @@ export function App() {
     <div className="app">
       <header className="cabecera">
         <a className="marca" href="./">
-          <span className="marca__icono" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
-              <path d="M7 3h7l4 4v14H7z" />
-              <path d="M10 12h5M10 16h3" />
-            </svg>
-          </span>
+          <img className="marca__logo" src="favicon.svg" alt="" width="34" height="34" />
           Anual
         </a>
         <div className="cabecera__acciones">

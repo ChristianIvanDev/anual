@@ -1,3 +1,5 @@
+<img src="public/favicon.svg" width="72" height="72" alt="">
+
 # Anual
 
 Simula tu declaración anual de personas físicas en México para el **ejercicio 2026** antes de presentarla: captura tus sueldos y tus deducciones personales y ve si te sale saldo a favor o a cargo, cuánto te ahorra cada deducción y qué parte se queda fuera por los topes de la ley. Todo se calcula en tu navegador.
